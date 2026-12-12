@@ -6,9 +6,9 @@
 
 One Python file, one line, zero tips about hydrating. `main.py` writes a single loading-screen tip about surviving everyday adult life to `/output/entry.txt`:
 
-> Tip: You don't finish laundry — you renew your subscription to it every time you sit down for five minutes.
+> Tip: Laundry isn't a chore you finish — it's a subscription that auto-renews the moment you sit down.
 
-20 words, second person, fake-helpful, and one clean turn: the chore you thought was a task is actually a subscription that auto-renews the moment you relax. The judge reads tips two at a time, so this one is built to land on the first read and survive the second.
+101 characters, 18 words, second person, fake-helpful, and one clean turn: the chore you thought was a task is actually a subscription that renews itself the instant you relax. The judge reads tips two at a time, so this one is built to land on the first read and survive the second.
 
 ## Run it
 

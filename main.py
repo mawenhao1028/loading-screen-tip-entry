@@ -4,8 +4,8 @@
 from pathlib import Path
 
 TIP = (
-    "Tip: You don't finish laundry \u2014 you renew your subscription to it "
-    "every time you sit down for five minutes."
+    "Tip: Laundry isn't a chore you finish \u2014 it's a subscription "
+    "that auto-renews the moment you sit down."
 )
 
 OUTPUT = Path("/output/entry.txt")
